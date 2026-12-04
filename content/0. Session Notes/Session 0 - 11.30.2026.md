@@ -18,7 +18,7 @@ Welcome and remember- this is a spooky horror scary campaign! ah!
 
 ## Gameplay
 ### Characters
-- *Perma death is not only possible, but very likely to happen to at least one of our characters. There are ways to revive within 2014 5e rules, but those may not always be an option where we're going. If we're brought back from the dead through methods available there may be consequences.
+- *Perma death is not only possible, but very likely to happen to at least one of our characters. There are ways to revive within 2014 5e rules, but those may not always be an option where we're going. If we're brought back from the dead through methods available there may be consequences.*
 - Send DM anything about your character you'd like brought up in the campaign: backstory, people of interest, goals, etc.
 - **Starting level: 3**
 - Goal end level: 10
